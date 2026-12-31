@@ -4,7 +4,11 @@ Is an isekai less likely to get a second season than other TV anime? No. In this
 
 Live report: https://gmanthenoxus.github.io/#/analysis/isekai-seasons
 
-## What I found
+## Who did what
+
+Moses picked the question and signed off the rules in `SCOPE.md`. Claude, an AI, sorted the isekai list, looked each one up in a second source, corrected the season matches and wrote the scripts.
+
+## What the count found
 
 | Question | Isekai | Other TV anime |
 | --- | --- | --- |

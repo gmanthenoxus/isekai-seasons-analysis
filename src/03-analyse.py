@@ -70,11 +70,11 @@ def test(n, a, b, f=gap, end=YEARS3):
     lo, hi = boot(a, b, lambda x, y: rate(x, f, end)-rate(y, f, end))
     T.append(dict(choice=n, isekai_shows=len(a), isekai_pct=p(rate(a, f, end)), other_shows=len(b), other_pct=p(rate(b, f, end)), gap_points=p(rate(a, f, end)-rate(b, f, end)), low=p(lo), high=p(hi)))
 first = lambda d: 2010*4 <= d['q'] <= 2023*4+1
-test('my rules', I, O)
+test('main rules', I, O)
 test('split seasons count as returns', I, O, split)
 test('game worlds are not isekai', [d for d in I if d['game_world'] != '1'], O+[d for d in I if d['game_world'] == '1'])
 test('four years instead of three', I, O, gap, YEARS4)
 test('borderline titles left out', [d for d in I if d['borderline'] != '1'], [d for d in O if d['borderline'] != '1'])
-test('site tag instead of my list', [d for d in D if d['tagged'] == '1'], [d for d in D if d['tagged'] != '1'])
+test('site tag instead of this list', [d for d in D if d['tagged'] == '1'], [d for d in D if d['tagged'] != '1'])
 test('first list, 2010 to spring 2023', [d for d in I if first(d)], [d for d in O if first(d)])
 out('fragile.csv', T)

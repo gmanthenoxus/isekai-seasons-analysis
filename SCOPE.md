@@ -24,7 +24,7 @@ Isekai come back as often as, or more often than, other anime from the same year
 - 60 automatic matches read by title: 57 looked right. The 3 wrong ones were spin-offs or a different show.
 - 60 shows with no match: no missed sequel spotted.
 - 28 shows link to a later show with a different name. Each gets checked by hand.
-- 157 shows carry the isekai tag, but about 60 of those are not isekai (Cop Craft, World Trigger). The tag cannot be used alone, so the list is made by hand, before results.
+- 157 shows carry the isekai tag, but about 60 of those are not isekai (Cop Craft, World Trigger). The tag cannot be used alone, so the list is made title by title, before results. Claude, an AI, makes it.
 - This check was from title knowledge, not looked up. The recheck looks up every isekai row.
 
 ## Fragile choices, tested in the report

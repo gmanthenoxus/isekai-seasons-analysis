@@ -4,8 +4,8 @@
 See `output/rows-kept.csv`. 10,891 TV entries become 2,546 first seasons. The first version stopped at 1,249.
 
 ## Judgement calls
-- **Sequels are not labelled.** A later show counts when it is linked, on TV, and its name opens the same way. 46 shows have a hand correction in `data/hand/returns.csv`: spin-offs, recaps, duplicate entries, sequels under a new name.
-- **Isekai.** 286 of the shows carry the tag, and 157 of those meet the scope's definition. Alice SOS has no tag but does fit, so it was added. Time travel alone, afterlives and ordinary online games are out. 40 of the 158 are close calls, marked `sure = no` and tested in `output/fragile.csv`.
+- **Sequels are not labelled.** A later show counts when it is linked, on TV, and its name opens the same way. 46 shows have a correction, made by Claude, in `data/hand/returns.csv`: spin-offs, recaps, duplicate entries, sequels under a new name.
+- **Isekai.** 286 of the shows carry the tag. Claude, an AI, sorted them one title at a time, and 157 meet the scope's definition. Alice SOS has no tag but does fit, so it was added. Time travel alone, afterlives and ordinary online games are out. 40 of the 158 are close calls, marked `sure = no` and tested in `output/fragile.csv`.
 - **Shows with less than three years.** `seasons_watched` says how many seasons of data a show has, up to spring 2026. Shows drop out of the count when that runs out.
 - **Older kids' shows** often rolled straight into a new title after a year, such as Digimon Adventure 02. That starts a year after the first season, so it counts.
 - **Same name, new cast** (Battle Spirits, Jewelpet, Yuusha) doesn't count as a second season.
