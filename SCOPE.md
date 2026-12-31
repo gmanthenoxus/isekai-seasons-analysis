@@ -38,3 +38,11 @@ Viewing figures, sales, manga or novel boosts, streaming rights, predictions abo
 
 ## Kill date
 One week after freeze.
+
+## Change after the first result, 31 December 2026
+Noxus asked for a longer list, after seeing the result for the first 89 isekai. What changed:
+- **Years:** premieres from January 1990 to spring 2025, not 2010 to spring 2023. About 2,550 shows, 158 of them isekai.
+- **Newer shows:** they haven't had three years yet, so they count only for the seasons they have had (Kaplan-Meier estimate).
+- **Unchanged:** the question, what counts as isekai, what counts as a second season, and the three years.
+
+Because this came after a result, the report shows the first list next to the longer one.

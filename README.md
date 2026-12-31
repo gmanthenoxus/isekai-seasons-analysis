@@ -8,19 +8,20 @@ Live report: https://gmanthenoxus.github.io/#/analysis/isekai-seasons
 
 | Question | Isekai | Other TV anime |
 | --- | --- | --- |
-| Shows counted | 89 | 1,160 |
-| Second season within three years | 21 (24%) | 163 (14%) |
+| Shows counted, 1990 to spring 2025 | 158 | 2,388 |
+| Second season within three years | 20% | 13% |
 | Same, after two years | 11% | 10% |
 
-- The lead is 9.5 points, with a likely range of 0.6 to 18.8.
-- Compared with shows of similar age, score and length it is 8.4 points, range -0.6 to 17.2. That could be luck.
-- Fan score goes with a bigger gap: 5% under 6.5, 32% at 8 or more.
-- With the fan sites' isekai tag instead of my list, the lead is 2.1 points.
+- The lead is 7.7 points, with a likely range of 0.2 to 15.5.
+- Compared with shows of similar age, score and length it is 6.3 points, range -0.9 to 14.1. That could be luck.
+- Fan score goes with a bigger gap: 7% under 6.5, 31% at 8 or more.
+- The first version of this list had 89 isekai, from 2010 to spring 2023. There the lead was 9.5 points, range 0.9 to 17.9.
+- Newer shows haven't had three years yet. They count for the time they have had (Kaplan-Meier estimate).
 
 ## Sources
 
 - [anime-offline-database](https://github.com/manami-project/anime-offline-database), release 2026-27, 4 July 2026, now archived. Open Database License 1.0 and Database Contents License 1.0.
-- Wikipedia and Anime News Network pages for each isekai, used to check season dates.
+- Wikipedia, Anime News Network and MyAnimeList pages for each isekai, used to check season dates.
 
 ## Reproduce it
 
@@ -35,14 +36,15 @@ python3 src/05-site-data.py out.ts   # the website's data file
 
 ## Limits
 
-- 89 isekai is a small group.
+- 158 isekai is still a small group, and 28 of them came back.
+- The list was extended after the first result was known.
 - Scores are from 2026. A good second season may have lifted the first one's score.
 - What counts as isekai is a judgement. Every yes and no is in `data/hand/isekai.csv`.
 - It shows what goes together, not what causes a renewal.
 
 ## Layout
 
-- `SCOPE.md`: the question and rules, frozen before any result
+- `SCOPE.md`: the question and rules, frozen before any result, with the later change at the end
 - `docs/DATA-NOTES.md`: quirks, judgement calls, mistakes found
 - `data/hand/`: the isekai list, shows left out, corrected matches, English titles
 - `data/clean/`, `output/`: results
